@@ -1,0 +1,115 @@
+# -------------------------------
+# OS / Editor / IDE
+# -------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.idea/
+*.iml
+
+# VS Code local workspace settings (optional to track in some teams)
+.vscode/
+*.code-workspace
+
+# -------------------------------
+# Logs / diagnostics
+# -------------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------------
+# Python / Django (backend)
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django runtime artifacts
+backend/db.sqlite3
+backend/db.sqlite3-journal
+backend/local_settings.py
+backend/media/
+backend/staticfiles/
+
+# Python packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# -------------------------------
+# Node / React (frontend)
+# -------------------------------
+frontend/node_modules/
+frontend/.npm/
+frontend/.pnpm-store/
+frontend/.yarn/
+frontend/.parcel-cache/
+frontend/.next/
+frontend/.nuxt/
+frontend/.svelte-kit/
+frontend/.cache/
+
+frontend/build/
+frontend/dist/
+frontend/coverage/
+
+# Generic TypeScript/JS build metadata
+*.tsbuildinfo
+
+# -------------------------------
+# Environment variables and secrets
+# -------------------------------
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+# Keep safe templates/example env files in git
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+!backend/logs/.gitkeep
+
+# Secret material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.der
+id_rsa
+id_rsa.pub
+
+# -------------------------------
+# Containers / deployment leftovers
+# -------------------------------
+*.pid
+*.seed
+tmp/
+temp/

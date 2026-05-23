@@ -1,0 +1,86 @@
+# -------------------------------
+# VCS and editor metadata
+# -------------------------------
+.git
+.gitignore
+.gitattributes
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# -------------------------------
+# Python cache and test artifacts
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Coverage and reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# -------------------------------
+# Virtual environments and local Python tooling
+# -------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# -------------------------------
+# Build and package artifacts
+# -------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# -------------------------------
+# Local runtime state (do not bake into image)
+# -------------------------------
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+*.log
+logs/
+*.pid
+*.seed
+tmp/
+temp/
+
+# -------------------------------
+# Secrets and environment files
+# -------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.der
+id_rsa
+id_rsa.pub
+
+# Keep sample env file available for docs/reference
+!.env.example
+
+# -------------------------------
+# OS noise
+# -------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini

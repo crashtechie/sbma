@@ -1,0 +1,17 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [0.1.0] - 2026-05-23
+
+### Added
+
+- Initial project structure for Small Business Management Application (SBMA).
+- Django backend foundation with JWT auth endpoints.
+- Protected health check endpoints with secret header and IP allowlist.
+- Backend configuration validation via environment variables.
+- Initial documentation structure and planning artifacts in `docs/`.
+
+### Notes
+
+- This is the initial documented release baseline.
