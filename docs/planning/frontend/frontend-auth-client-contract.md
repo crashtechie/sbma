@@ -187,5 +187,5 @@ async function loginFlow(client: AuthClient, store: AuthTokenStore, input: Login
 
 - Milestone 3 API spec: [./frontend-milestone-3-auth-api-spec.md](./frontend-milestone-3-auth-api-spec.md)
 - Milestone checklist: [./frontend-implementation-checklist.md](./frontend-implementation-checklist.md)
-- Backend API reference: [../backend/api-reference.md](../backend/api-reference.md)
+- Backend API reference: [../../backend/api-reference.md](../../backend/api-reference.md)
 - Implementation skeleton: [./frontend-auth-implementation-skeleton.md](./frontend-auth-implementation-skeleton.md)

@@ -53,7 +53,7 @@ Minimum expectation for meaningful backend changes:
 Frontend is currently not scaffolded. Use:
 
 - Frontend status: [frontend/README.md](frontend/README.md)
-- Frontend milestone checklist: [planning/frontend-implementation-checklist.md](planning/frontend-implementation-checklist.md)
+- Frontend milestone checklist: [planning/frontend/frontend-implementation-checklist.md](planning/frontend/frontend-implementation-checklist.md)
 
 ## 7. Planning And Documentation Standards
 

@@ -36,4 +36,4 @@ The following folders already existed and are intentionally preserved:
 2. Set up backend with [Backend Setup And Run](./backend/setup-and-run.md).
 3. Validate runtime with [Operations Health Checks](./operations/health-checks.md).
 4. Follow [Contributor Onboarding](./contributor-onboarding.md) for end-to-end onboarding.
-5. Use [Frontend Checklist](./planning/frontend-implementation-checklist.md) when building the UI app.
+5. Use [Frontend Checklist](./planning/frontend/frontend-implementation-checklist.md) when building the UI app.

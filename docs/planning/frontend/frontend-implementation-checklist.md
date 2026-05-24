@@ -26,6 +26,10 @@ Reference spec:
 
 ## Milestone 2: App Shell And Routing
 
+Reference spec:
+
+- [Frontend Milestone 2 App Shell Feature Spec](./frontend-milestone-2-app-shell-feature-spec.md)
+
 ### Deliverables
 
 - [ ] Add root layout and navigation shell.
@@ -86,6 +90,10 @@ Reference spec:
 
 ## Milestone 6: Testing And Release Readiness
 
+Reference plan:
+
+- [Frontend Testing And Release Plan](./frontend-testing-and-release-plan.md)
+
 ### Deliverables
 
 - [ ] Unit tests for auth and state logic.
@@ -100,7 +108,7 @@ Reference spec:
 
 ## Cross-Links
 
-- Backend setup: [../backend/setup-and-run.md](../backend/setup-and-run.md)
-- Backend API: [../backend/api-reference.md](../backend/api-reference.md)
-- Frontend status: [../frontend/README.md](../frontend/README.md)
-- Templates for design docs: [../templates/README.md](../templates/README.md)
+- Backend setup: [../../backend/setup-and-run.md](../../backend/setup-and-run.md)
+- Backend API: [../../backend/api-reference.md](../../backend/api-reference.md)
+- Frontend status: [../../frontend/README.md](../../frontend/README.md)
+- Templates for design docs: [../../templates/README.md](../../templates/README.md)

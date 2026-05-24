@@ -13,4 +13,4 @@ Use these templates to keep project documentation consistent as SBMA grows.
 1. Copy the relevant template into the appropriate docs section.
 2. Replace placeholder values.
 3. Link the new document from [../README.md](../README.md).
-4. If it is implementation work, add or update a planning item in [../planning/frontend-implementation-checklist.md](../planning/frontend-implementation-checklist.md) or another planning file.
+4. If it is implementation work, add or update a planning item in [../planning/frontend/frontend-implementation-checklist.md](../planning/frontend/frontend-implementation-checklist.md) or another planning file.

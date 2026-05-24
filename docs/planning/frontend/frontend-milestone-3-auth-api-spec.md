@@ -284,7 +284,7 @@ Body: empty.
 
 ## Cross-Links
 
-- Backend API reference: [../backend/api-reference.md](../backend/api-reference.md)
+- Backend API reference: [../../backend/api-reference.md](../../backend/api-reference.md)
 - Milestone checklist: [./frontend-implementation-checklist.md](./frontend-implementation-checklist.md)
-- Feature spec template: [../templates/api-endpoint-template.md](../templates/api-endpoint-template.md)
+- Feature spec template: [../../templates/api-endpoint-template.md](../../templates/api-endpoint-template.md)
 - Frontend auth client contract: [./frontend-auth-client-contract.md](./frontend-auth-client-contract.md)
